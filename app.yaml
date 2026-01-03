@@ -1,0 +1,18 @@
+name: latent-upscaler-tool
+type: gradio-space
+sdk: gradio
+
+metadata:
+  space_id: Chris4K/latent-upscaler-tool
+  original_url: https://huggingface.co/spaces/Chris4K/latent-upscaler-tool
+
+deploy:
+  targets:
+    - public-repo
+    - huggingface
+
+build:
+  command: bash build.sh
+
+test:
+  command: echo "Tests not yet implemented"
